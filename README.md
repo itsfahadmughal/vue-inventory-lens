@@ -28,3 +28,16 @@ npm test
 Reorder quantity is a simple illustrative heuristic (twice the threshold minus stock). The project does not issue purchase orders; no authentication, backend, multi-user sync or real business integrations are implemented. Data is saved only in the current browser and storage can be reset by clearing the site data.
 
 No third-party client code, private customer information or credentials are included.
+
+
+## Publish the demo
+
+In repository **Settings → Pages**, choose **GitHub Actions** as the source. Then run **Deploy portfolio demo** from the **Actions** tab on `main`. The workflow builds with the project base path, loads the compiled app in Chromium to verify it, and captures desktop and mobile screenshots before deploying only the compiled site. The deployment run shows the published URL.
+
+After a successful deployment:
+
+- [Live demo](https://itsfahadmughal.github.io/vue-inventory-lens/)
+- [Desktop screenshot](https://itsfahadmughal.github.io/vue-inventory-lens/screenshots/demo-desktop.png)
+- [Mobile screenshot](https://itsfahadmughal.github.io/vue-inventory-lens/screenshots/demo-mobile.png)
+
+The screenshots are also available as the `demo-screenshots` artifact of the deployment workflow.
